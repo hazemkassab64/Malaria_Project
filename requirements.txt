@@ -1,0 +1,8 @@
+tensorflow
+tensorflow-datasets
+streamlit
+pillow
+numpy
+matplotlib
+seaborn
+scikit-learn
